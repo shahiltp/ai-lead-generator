@@ -1,0 +1,63 @@
+[
+  {
+    "id": "emp_001_1",
+    "name": "Sarah Al-Mansouri",
+    "title": "Chief Marketing Officer",
+    "department": "Marketing",
+    "email": "sarah.almansouri@retailmax-solutions.com",
+    "company_id": "comp_001",
+    "decision_maker": true,
+    "linkedin_url": "https://linkedin.com/in/sarah-almansouri"
+  },
+  {
+    "id": "emp_001_2",
+    "name": "Michael Chen",
+    "title": "VP of Customer Experience",
+    "department": "Customer Experience",
+    "email": "michael.chen@retailmax-solutions.com",
+    "company_id": "comp_001",
+    "decision_maker": true,
+    "linkedin_url": "https://linkedin.com/in/michael-chen"
+  },
+  {
+    "id": "emp_002_1",
+    "name": "Dr. Ahmed Al-Rashid",
+    "title": "Head of Customer Analytics",
+    "department": "Data & Analytics",
+    "email": "ahmed.alrashid@nationalbank-fg.com",
+    "company_id": "comp_002",
+    "decision_maker": true,
+    "linkedin_url": "https://linkedin.com/in/ahmed-alrashid"
+  },
+  {
+    "id": "emp_002_2",
+    "name": "Fatima Hassan",
+    "title": "VP of Customer Service",
+    "department": "Customer Service",
+    "email": "fatima.hassan@nationalbank-fg.com",
+    "company_id": "comp_002",
+    "decision_maker": true,
+    "linkedin_url": "https://linkedin.com/in/fatima-hassan"
+  },
+  {
+    "id": "emp_003_1",
+    "name": "John Stevens",
+    "title": "Director of Marketing & Customer Insights",
+    "department": "Marketing",
+    "email": "john.stevens@travelhub-me.com",
+    "company_id": "comp_003",
+    "decision_maker": true,
+    "linkedin_url": "https://linkedin.com/in/john-stevens"
+  },
+  {
+    "id": "emp_003_2",
+    "name": "Laila Abdullah",
+    "title": "Head of Guest Experience",
+    "department": "Operations",
+    "email": "laila.abdullah@travelhub-me.com",
+    "company_id": "comp_003",
+    "decision_maker": true,
+    "linkedin_url": "https://linkedin.com/in/laila-abdullah"
+  }
+]
+

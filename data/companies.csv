@@ -1,0 +1,5 @@
+id,name,industry,size,website,location,description,revenue_range,employee_count
+comp_001,RetailMax Solutions,Retail & E-commerce,Large,https://retailmax-solutions.com,"Dubai, UAE","RetailMax Solutions is a leading omnichannel retail company operating across the Middle East with 150+ stores and a rapidly growing e-commerce platform. They serve over 2 million customers annually.",$100M-$500M,1500
+comp_002,NationalBank Financial Group,Banking & Financial Services,Enterprise,https://nationalbank-fg.com,"Riyadh, Saudi Arabia","NationalBank Financial Group is one of the largest banking institutions in the region with 5 million+ customers. They offer retail banking, corporate banking, and wealth management services.",$1B+,8500
+comp_003,TravelHub Middle East,Hospitality & Travel,Medium,https://travelhub-me.com,"Abu Dhabi, UAE","TravelHub is a regional travel and hospitality platform offering hotel bookings, flight reservations, and travel packages. They work with 500+ hotels and serve business and leisure travelers.",$20M-$50M,350
+

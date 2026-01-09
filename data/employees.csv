@@ -1,0 +1,8 @@
+id,name,title,department,email,company_id,decision_maker,linkedin_url
+emp_001_1,Sarah Al-Mansouri,Chief Marketing Officer,Marketing,sarah.almansouri@retailmax-solutions.com,comp_001,true,https://linkedin.com/in/sarah-almansouri
+emp_001_2,Michael Chen,VP of Customer Experience,Customer Experience,michael.chen@retailmax-solutions.com,comp_001,true,https://linkedin.com/in/michael-chen
+emp_002_1,Dr. Ahmed Al-Rashid,Head of Customer Analytics,Data & Analytics,ahmed.alrashid@nationalbank-fg.com,comp_002,true,https://linkedin.com/in/ahmed-alrashid
+emp_002_2,Fatima Hassan,VP of Customer Service,Customer Service,fatima.hassan@nationalbank-fg.com,comp_002,true,https://linkedin.com/in/fatima-hassan
+emp_003_1,John Stevens,Director of Marketing & Customer Insights,Marketing,john.stevens@travelhub-me.com,comp_003,true,https://linkedin.com/in/john-stevens
+emp_003_2,Laila Abdullah,Head of Guest Experience,Operations,laila.abdullah@travelhub-me.com,comp_003,true,https://linkedin.com/in/laila-abdullah
+
